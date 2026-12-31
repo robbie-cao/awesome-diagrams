@@ -12,6 +12,7 @@
 - [Mind Mapping](#mind-mapping)
 - [Charts](#charts)
 - [Free Diagramming](#free-diagramming)
+- [Online Diagram Tools](#online-diagram-tools)
 - [Misc](#misc)
 
 ## General Graph Drawing
@@ -47,6 +48,10 @@
 - [echarts](http://echarts.baidu.com)
 
 ## Free Diagramming
+
+## Online Diagram Tools
+
+- [DiagramPreview](https://diagrampreview.com/en/mermaid-to-drawio) - Free online workspace for previewing Mermaid, PlantUML, D2, and draw.io files, converting Mermaid to editable draw.io XML, and diffing diagrams in PR reviews.
 
 ## Misc
 
